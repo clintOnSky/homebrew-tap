@@ -19,3 +19,14 @@ Or download `Trapeze.dmg` from [Releases](https://github.com/clintOnSky/homebrew
 
 Something not working? [Open an issue](https://github.com/clintOnSky/homebrew-tap/issues) with your macOS version and
 the app you were moving.
+
+## Reach
+
+See and control your Mac from your iPhone, Android phone or Android TV. Free. Needs macOS 14 or later, on an Apple
+silicon or Intel Mac.
+
+```
+brew install --cask clintonsky/tap/reach
+```
+
+How to set it up, the Android app and other downloads: [clintOnSky/reach](https://github.com/clintOnSky/reach).

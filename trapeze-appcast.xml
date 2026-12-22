@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Trapeze</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Tue, 22 Dec 2026 14:32:46 +0100</pubDate>
+            <sparkle:version>1.0.0</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Drag a full-screen window by its top edge and let go on another monitor, or press ⌃⌥⌘M.
+- The window slides across in one movement and stays full screen.
+- Shortcuts you can change, open at login, and a guide for the two permissions.
+- Free for 7 days, then one payment.
+]]></description>
+            <enclosure url="https://github.com/clintOnSky/homebrew-tap/releases/download/trapeze-1.0.0/Trapeze.dmg" length="2257778" type="application/octet-stream" sparkle:edSignature="CazF+XBNUc32Folff6v2Hy8OaetuXV+dVFsRYROP/TtkDeuvYJzZoAYjBLLYpsd/sRtcf8Q9pAMpr4F5z0GQCg=="/>
+        </item>
+    </channel>
+</rss>

@@ -30,3 +30,14 @@ brew install --cask clintonsky/tap/reach
 ```
 
 How to set it up, the Android app and other downloads: [clintOnSky/reach](https://github.com/clintOnSky/reach).
+
+## Murmur
+
+Hold-to-talk dictation that runs entirely on your Mac: hold a key, speak, let go, and your words are typed into any
+app. Free. Needs macOS 14 or later and an Apple silicon Mac.
+
+```
+brew install --cask clintonsky/tap/murmur
+```
+
+How to set it up and other downloads: [clintOnSky/murmur](https://github.com/clintOnSky/murmur).

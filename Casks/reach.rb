@@ -1,6 +1,6 @@
 cask "reach" do
-  version "1.9.13"
-  sha256 "96a881aae4878679bb5ae7ef913fc74b012e9f38e28a3b71a0ed023db3320f2e"
+  version "1.9.14"
+  sha256 "8b48f8a0a2ceb3811b4d65ed9b3f1805033749ddad2b3abcbc1776468ab360c7"
 
   url "https://github.com/clintOnSky/reach/releases/download/v#{version}/Reach.dmg"
   name "Reach"

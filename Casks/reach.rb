@@ -4,7 +4,7 @@ cask "reach" do
 
   url "https://github.com/clintOnSky/reach/releases/download/v#{version}/Reach.dmg"
   name "Reach"
-  desc "See and control your Mac from a phone or Android TV"
+  desc "See and control your computer from a phone or TV"
   homepage "https://github.com/clintOnSky/reach"
 
   depends_on macos: :sonoma

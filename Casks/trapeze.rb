@@ -1,6 +1,6 @@
 cask "trapeze" do
-  version "1.1.0"
-  sha256 "60356809aae53bf1c538185a5aa69e7f968f0a0bdb4e39b2cbbac543a985aeee"
+  version "1.1.1"
+  sha256 "0ee585babf0c3f52346a6031407d6436b09fe9ddef6eced867ea808e3f2729da"
 
   url "https://github.com/clintOnSky/homebrew-tap/releases/download/trapeze-#{version}/Trapeze.dmg"
   name "Trapeze"

@@ -3,6 +3,19 @@
     <channel>
         <title>Trapeze</title>
         <item>
+            <title>1.1.1</title>
+            <pubDate>Wed, 23 Dec 2026 17:56:26 +0100</pubDate>
+            <sparkle:version>1.1.1</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Updates are now checked for a valid signature before they are opened, not just before they are installed.
+- Includes the latest security fixes from Sparkle, which handles updates.
+- Removed the developer's test modes from the app.
+]]></description>
+            <enclosure url="https://github.com/clintOnSky/homebrew-tap/releases/download/trapeze-1.1.1/Trapeze.dmg" length="2419060" type="application/octet-stream" sparkle:edSignature="QsgQuBVMDVfZniph8qX22dxtTXAlOyY1ZFDCjXRU4IiE7YgZvE6xmeXUYldq7h4FEE5xS5LSPdVDU9c7DcJQAQ=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Wed, 23 Dec 2026 16:51:08 +0100</pubDate>
             <sparkle:version>1.1.0</sparkle:version>

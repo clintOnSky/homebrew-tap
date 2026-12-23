@@ -3,6 +3,20 @@
     <channel>
         <title>Trapeze</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Wed, 23 Dec 2026 16:51:08 +0100</pubDate>
+            <sparkle:version>1.1.0</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- A new step-by-step guide when you first open Trapeze: the two permissions one at a time, a practice window to drag
+  to your other monitor, and what the free trial includes and costs afterwards.
+- If you close the guide halfway, Trapeze picks up where you left off. It's also in the menu: How to Use Trapeze.
+- When the trial ends, one clear window says so, with a place to paste your license key.
+]]></description>
+            <enclosure url="https://github.com/clintOnSky/homebrew-tap/releases/download/trapeze-1.1.0/Trapeze.dmg" length="2480675" type="application/octet-stream" sparkle:edSignature="YWuqWRI1z+FaTTIr4dwozwDPrLOZT4uH5qirxsyacaxH+EtDuu/JxHUP/0KrS5hIGMlL9RPzaMdaqVmhXeEoCg=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Tue, 22 Dec 2026 14:32:46 +0100</pubDate>
             <sparkle:version>1.0.0</sparkle:version>

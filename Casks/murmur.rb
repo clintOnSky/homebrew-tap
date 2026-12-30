@@ -1,6 +1,6 @@
 cask "murmur" do
-  version "1.4.3"
-  sha256 "cda8691a99d9ca281bd3574bd57b112c9141a7a26ab0d7883532c024fcc86ca8"
+  version "1.4.4"
+  sha256 "903d4c79841dedd66a49ab1652c52ed231fd11362bd7ace104d51f356c2b5321"
 
   url "https://github.com/clintOnSky/murmur/releases/download/v#{version}/Murmur.dmg"
   name "Murmur"
